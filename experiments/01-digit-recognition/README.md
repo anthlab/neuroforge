@@ -1,35 +1,35 @@
 # 01 — Digit Recognition
 
-Primer experimento de NeuroForge: construir y comprender una red neuronal que clasifique números manuscritos del 0 al 9.
+NeuroForge's first experiment: build and understand a neural network that classifies handwritten digits from 0 to 9.
 
-## Objetivos
+## Objectives
 
-- Explorar el dataset de dígitos de scikit-learn (imágenes de 8 × 8 píxeles).
-- Construir una red neuronal con PyTorch.
-- Comprender pesos, sesgos, funciones de activación, pérdida, backpropagation y optimización.
-- Evaluar la generalización con datos separados del entrenamiento.
-- Realizar inferencias y desarrollar una interfaz para dibujar números.
-- Documentar resultados reproducibles y, posteriormente, evaluar la robustez del modelo en un entorno autorizado.
+- Explore the scikit-learn digits dataset (8 × 8 pixel images).
+- Build a neural network with PyTorch.
+- Understand weights, biases, activation functions, loss, backpropagation, and optimization.
+- Evaluate generalization using data held out from training.
+- Perform inference and develop a digit-drawing interface.
+- Document reproducible results and subsequently evaluate model robustness in an authorized environment.
 
-## Plan de trabajo
+## Roadmap
 
-- [ ] Preparar el entorno Python.
-- [ ] Explorar y preparar el dataset.
-- [ ] Definir la arquitectura.
-- [ ] Entrenar el modelo.
-- [ ] Evaluar el rendimiento.
-- [ ] Realizar predicciones.
-- [ ] Crear una interfaz de dibujo.
-- [ ] Documentar evidencias.
+- [ ] Set up the Python environment.
+- [ ] Explore and prepare the dataset.
+- [ ] Define the architecture.
+- [ ] Train the model.
+- [ ] Evaluate performance.
+- [ ] Make predictions.
+- [ ] Build a drawing interface.
+- [ ] Document evidence and results.
 
-## Estructura
+## Structure
 
-| Directorio | Finalidad |
+| Directory | Purpose |
 |---|---|
-| src/ | Código de preparación de datos, modelo, entrenamiento y evaluación. |
-| models/ | Artefactos generados por el entrenamiento (no versionados por defecto). |
-| web/ | Interfaz de dibujo e inferencia. |
-| security/ | Pruebas de seguridad futuras, según el avance de la formación. |
-| evidence/ | Resultados, gráficas y evidencias verificadas. |
+| src/ | Data preparation, model, training, and evaluation code. |
+| models/ | Generated model artifacts (not tracked by default). |
+| web/ | Drawing and inference interface. |
+| security/ | Future security tests aligned with the learning path. |
+| evidence/ | Verified results, charts, and supporting evidence. |
 
-Estado: estructura inicial. Todavía no existe un modelo entrenado.
+Status: initial project structure. No model has been trained yet.
