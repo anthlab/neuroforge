@@ -1,5 +1,5 @@
-# Documentación de NeuroForge
+# NeuroForge Documentation
 
-Documentación transversal de los experimentos: metodología, decisiones técnicas, reproducibilidad y conclusiones.
+Shared documentation for the experiments: methodology, technical decisions, reproducibility, and conclusions.
 
-Los resultados se incorporarán conforme se realicen y verifiquen los experimentos. Los apuntes teóricos generales se mantienen en [ai-security](https://github.com/anthlab/ai-security).
+Results will be added as experiments are conducted and verified. General theoretical study notes are maintained in [ai-security](https://github.com/anthlab/ai-security).
