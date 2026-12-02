@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Generated model artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
